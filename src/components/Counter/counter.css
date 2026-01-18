@@ -1,0 +1,13 @@
+.counter {
+  border: 2px solid #444;
+  padding: 15px;
+}
+
+.counter .box {
+  margin-top: 10px;
+}
+
+.counter button {
+  margin-right: 10px;
+  padding: 8px 15px;
+}
